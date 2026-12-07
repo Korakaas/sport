@@ -283,7 +283,13 @@ var OVR = {
  '2026-11-25':{k:'B',hint:'Puis la mini-mobilité du mercredi (onglet Séance, « Mini-mob. mercredi »), dans la foulée ou plus tard dans la journée.'},
  '2026-11-27':{k:'C',hint:'Vise environ 50 min : saute les options si tu es fatiguée. Planche latérale : tenue plus courte, ou genou du bas posé.'},
  '2026-11-28':{k:'rest',t:'Repos',hint:'Week-end pris : pas de séance.'},
- '2026-11-29':{k:'rest',t:'Repos',hint:'Week-end pris : pas de séance.'}
+ '2026-11-29':{k:'rest',t:'Repos',hint:'Week-end pris : pas de séance.'},
+ '2026-12-07':{k:'dance',t:'Danse (soir)',hint:'Pas de séance cardio L cette semaine.'},
+ '2026-12-08':{k:'A',hint:'Dans la journée, yoga de 19 h 30 à 20 h 30. Séance allégée : fente bulgare à 2 kg, squat sur une jambe à 4 kg.'},
+ '2026-12-10':{k:'tests',t:'Tests de force',hint:'Onglet Tests, colonne S8. Échauffe-toi 10 min, arrête-toi à la cible. Si tu as la danse classique ce soir, fais-les avant.'},
+ '2026-12-11':{k:'tissu',t:'Tissu (midi)',hint:'Tissu déplacé à vendredi. Pilates de 18 h à 19 h. Rien d’autre aujourd’hui.'},
+ '2026-12-12':{k:'C',hint:'Séance allégée. Si la semaine est trop chargée, tu peux la sauter.'},
+ '2026-12-13':{k:'M',hint:'Puis les tests de souplesse (onglet Tests, colonne S8).'}
 };
 var VAC = {1:'Vacances : pas de danse lundi. Séance A lundi ou mardi. Si tu la fais lundi, décale la mini-mobilité au mardi.',2:'Vacances : ni danse ni tissu. Séances espacées de 48 h, remplacement du tissu jeudi (facultatif).'};
 
@@ -306,6 +312,7 @@ function planFor(d){
   var out={k:k,date:key,hint:base.hint||'',sess:null,title:'',sub:''};
   if(SESS[k]){out.sess=k;out.title=SESS[k].name;out.sub=SESS[k].sub;}
   else if(k==='free'){out.sess=base.s;out.title=base.t;out.sub='Séance A possible';}
+  else if(k==='tests'){out.title=base.t;out.sub='À la place de la séance B';}
   else {out.title=base.t;out.sub='Rien de prévu au programme';}
   return out;
 }
@@ -322,6 +329,7 @@ function dayCode(p){
   if(p.k==='R')return 'R';
   if(p.k==='dance')return 'D';
   if(p.k==='tissu')return 'T';
+  if(p.k==='tests')return 'Te';
   if(p.k==='free')return 'A?';
   return '·';
 }
@@ -531,6 +539,7 @@ function vToday(){
     if(p.k==='dance')h+='<button class="btn" data-act="go" data-sess="L">Cardio du lundi, 30 min</button>';
     h+='<button class="btn" data-act="go" data-sess="X">Bonus écarts, ~12 min (échauffement inclus)</button>';
   }
+  if(p.k==='tests')h+='<button class="btn" data-act="opentests">Ouvrir les tests</button>';
   h+='<button class="btn ghost" data-act="go" data-sess="W">Marche rapide, 25 min (option)</button>';
   h+='<button class="btn ghost" data-act="pick">Choisir une autre séance</button></section>';
   var sk=ymd(now), sv=(state.steps&&state.steps[sk]!=null)?state.steps[sk]:'';
@@ -873,6 +882,7 @@ document.addEventListener('click',function(e){
   }
   else if(a==='actt'){var ad1=t.dataset.d,ak1=t.dataset.k;if(!state.act)state.act={};var o1=state.act[ad1]||(state.act[ad1]={});o1[ak1]=!o1[ak1];if(!o1.D&&!o1.T)delete state.act[ad1];save();render();}
   else if(a==='jmore'){var jc0=document.querySelector('.chips'),sl0=jc0?jc0.scrollLeft:0;ui.jn=(ui.jn||7)+7;render();var jc1=document.querySelector('.chips');if(jc1)jc1.scrollLeft=sl0;}
+  else if(a==='opentests'){ui.tab='tests';render();window.scrollTo(0,0);}
   else if(a==='jopen'){ui.jd=ymd(new Date());ui.tab='log';render();window.scrollTo(0,0);}
   else if(a==='set'){
     var id=t.dataset.ex,i=+t.dataset.i,lg=getLog(ui.date,ui.sess,true);
