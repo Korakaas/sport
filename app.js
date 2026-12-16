@@ -147,7 +147,7 @@ var LOADS = {
 };
 
 var SESS = {
- A:{name:'Séance A',sub:'Bas du corps, hanches, chaîne postérieure',mins:'~45 min',blocks:[
+ A:{name:'Séance A',sub:'Bas du corps, hanches, chaîne postérieure',mins:'~35 min',blocks:[
   {t:'Échauffement',m:'~8 min',ex:[R('hipcircles',1,'4 cercles/côté',{tempo:'lent'}),R('lungerot',1,'5/côté',{tempo:'2-0-2-0'}),R('clock',2,'2 tours/côté',{tempo:'lent',rest:15})]},
   {t:'Force',m:'~20 min',force:true,ex:[
     R('squat1',2,'8/côté',{tempo:'3-1-1-0',rest:75,rir:'3',kg:'kg (1 haltère)',legs:1,main:1,slow:1}),
@@ -155,9 +155,8 @@ var SESS = {
     R('bulgare',2,'8/côté',{tempo:'3-0-1-0',rest:75,rir:'3',kg:'kg par haltère',legs:1,main:1,slow:1}),
     R('hipthrust',2,'10',{tempo:'2-1-1-2',rest:60,rir:'3',kg:'kg (haltères sur les hanches, total)'}),
     R('birddog',2,'8/côté',{tempo:'lent, 2 s de tenue',rest:30,rir:'3'})]},
-  {t:'Mobilité active',m:'~12 min',ex:[R('couch',2,'30 s/côté',{tempo:'tenue',rest:15,hold:30}),R('hamcr',2,'3 cycles/côté',{tempo:'5 s contraction, 20 s relâche',rest:15,hold:20}),R('frog',2,'30 s',{tempo:'tenue',rest:15,hold:30}),R('slr',2,'6/côté',{tempo:'2-0-2-3',rest:20})]},
   {t:'Retour au calme',m:'~3 min',ex:[R('dog',1,'30 s',{tempo:'pédalage lent',hold:30,opt:1}),R('child',1,'6 respirations')]}]},
- B:{name:'Séance B',sub:'Poussée, tirage, épaules',mins:'~45-50 min',blocks:[
+ B:{name:'Séance B',sub:'Poussée, tirage, épaules',mins:'~35 min',blocks:[
   {t:'Échauffement',m:'~8 min',ex:[R('wrists',1,'1-2 min',{tempo:'lent',opt:1}),R('shcircles',1,'4/sens/bras',{tempo:'lent'}),R('catcow',1,'6/côté',{tempo:'lent'}),R('dog',1,'30 s',{tempo:'pédalage lent',hold:30,opt:1}),R('wallhalf',2,'15 s/côté',{tempo:'tenue',rest:15,hold:15})]},
   {t:'Force',m:'~20 min',force:true,ex:[
     R('pushup',2,'6-8',{tempo:'3-0-1-0',rest:75,rir:'2-3',kg:'hauteur d\'appui, cm',push:1,main:1,slow:1,lower:1}),
@@ -165,9 +164,8 @@ var SESS = {
     R('pullover',2,'10',{tempo:'3-0-1-1',rest:60,rir:'3',kg:'kg (1 haltère)'}),
     R('ohp',2,'8',{tempo:'2-0-1-0',rest:75,rir:'3',kg:'kg par haltère'}),
     R('ytw',1,'1 tour (8 Y + 8 T + 8 W)',{tempo:'1 s de tenue en haut',rest:45,rir:'3',kg:'kg par haltère (0 = sans)'}),
-    R('extdorsale',2,'6 × 5 s',{tempo:'tenue de 5 s en haut',rest:45,rir:'3'}),
-    R('plankreach',2,'6/côté',{tempo:'2 s de tenue en haut',rest:45,rir:'3',core:1})]},
-  {t:'Mobilité active',m:'~12 min',ex:[R('wallangel',2,'8',{tempo:'2 s de tenue en haut',rest:20}),R('lats',2,'3 cycles',{tempo:'5 s contraction, 20 s relâche',rest:15,hold:75}),R('priere',2,'8 respirations',{tempo:'lent',rest:20,hold:40})]},
+    R('extdorsale',2,'6 × 5 s',{tempo:'tenue de 5 s en haut',rest:45,rir:'3'})]},
+  {t:'Mobilité active',m:'~6 min',ex:[R('wallangel',2,'8',{tempo:'2 s de tenue en haut',rest:20}),R('priere',2,'8 respirations',{tempo:'lent',rest:20,hold:40})]},
   {t:'Retour au calme',m:'~3 min',ex:[R('resp',1,'6 respirations')]}]},
  C:{name:'Séance C',sub:'Full body, équilibres, gainage, écarts',mins:'~60-65 min',blocks:[
   {t:'Échauffement et équilibres',m:'~12 min',ex:[R('wrists',1,'1-2 min',{tempo:'lent',opt:1}),R('sunsal',1,'2 tours lents',{tempo:'1 mouvement par respiration',opt:1}),R('cars',1,'4/côté',{tempo:'lent'}),R('deepsquat',1,'30 s',{hold:30}),R('unieyes',2,'20 s/côté',{tempo:'tenue',rest:15,hold:20}),R('crow',2,'5 s',{tempo:'tenue',rest:30,hold:5})]},
@@ -183,8 +181,8 @@ var SESS = {
     R('lsit',2,'10 s',{tempo:'tenue',rest:45,rir:'3',hold:10})]},
   {t:'Mobilité active',m:'~19 min',ex:[R('halfsplit',2,'3 cycles/côté',{tempo:'5 s contraction, 20 s relâche',rest:15,hold:20}),R('pancake',2,'30 s + 5 relevés',{tempo:'tenue',rest:15,hold:30}),R('cossack',2,'6/côté',{tempo:'3-1-1-0',rest:20,kg:'kg (haltère en gobelet, 0 = sans)',alt:[{w:5,id:'pancakelunge',reps:'10-12/côté',tempo:'lent',kg:''},{w:9,id:'cossack',reps:'6/côté',tempo:'3-1-1-0'}]}),R('kneelunge',1,'6-8/côté',{tempo:'lent, sans taper le genou',rest:20,kg:'kg par haltère (0 = sans)'}),R('splitslide',1,'4-5 par direction et par côté',{tempo:'3 s en descente',rest:20}),R('chairbridge',2,'6-8 bascules',{tempo:'lent',rest:20,alt:{w:9,reps:'8 bascules',tempo:'2 s en haut et en bas'}}),R('sphinx',2,'6/côté',{tempo:'2 s de tenue',rest:20})]},
   {t:'Retour au calme',m:'~3 min',ex:[R('twist',1,'6 respirations/côté'),R('moonsal',1,'2 tours lents',{tempo:'1 mouvement par respiration',opt:1})]}]},
- M:{name:'Mini-mobilité',sub:'Un seul tour, intensité 6/10, jamais de douleur',mins:'19-24 min',blocks:[
-  {t:'Circuit (15 s de transition)',m:'1 tour',ex:[R('hipcircles',1,'5/côté',{tempo:'lent'}),R('couch',1,'45 s/côté',{tempo:'tenue',hold:45}),R('skydive',2,'15 s',{tempo:'tenue',rest:15,hold:15,alt:{w:5,reps:'20 s',hold:20}}),R('pigeonh',1,'8/côté + 5 levés de cuisse arrière',{tempo:'descente 3 s, dos droit, mains derrière la tête ; levés tenus 2-3 s'}),R('lungeham',1,'8/côté',{tempo:'lent, sans pulsations'}),R('halfsplit',1,'3 cycles/côté',{tempo:'5 s contraction, 20 s relâche',hold:20}),R('pancake',1,'45 s + 5 relevés',{tempo:'tenue',hold:45}),R('strwall',1,'3 cycles',{tempo:'5 s pression, 20 s en avançant',hold:20}),R('cossack',1,'6/côté',{tempo:'3-1-1-0',kg:'kg (haltère en gobelet, 0 = sans)'}),R('wallangel',1,'8',{tempo:'2 s en haut'}),R('shpulse',1,'10',{tempo:'lent, sans rebond'}),R('sphinx',1,'6/côté',{tempo:'2 s de tenue'}),R('brasmur',1,'30 s/côté',{tempo:'tenue',hold:30}),R('chameau',1,'3 respirations',{tempo:'lent, poitrine haute',hold:20,alt:[{w:5,reps:'4 respirations',hold:25},{w:9,id:'chameaubras',reps:'3/côté',tempo:'lent, poitrine haute'}]}),R('pontsurelev',1,'5 × 5 s',{tempo:'5 s de tenue',from:9}),R('dog',1,'30 s',{tempo:'pédalage lent',hold:30,opt:1}),R('treesq',1,'20-30 s/côté',{tempo:'tenue',hold:30}),R('dancer',1,'3 respirations/côté',{tempo:'lent'}),R('ystand',1,'10-15 s/côté',{tempo:'tenue',hold:15}),R('moonsal',1,'2 tours lents',{tempo:'1 mouvement par respiration',opt:1})]}]},
+ M:{name:'Mini-mobilité',sub:'Un seul tour, intensité 6/10, jamais de douleur',mins:'~15 min',blocks:[
+  {t:'Circuit (15 s de transition)',m:'1 tour',ex:[R('hipcircles',1,'5/côté',{tempo:'lent'}),R('couch',1,'45 s/côté',{tempo:'tenue',hold:45}),R('pigeonh',1,'8/côté + 5 levés de cuisse arrière',{tempo:'descente 3 s, dos droit, mains derrière la tête ; levés tenus 2-3 s'}),R('lungeham',1,'8/côté',{tempo:'lent, sans pulsations'}),R('halfsplit',1,'3 cycles/côté',{tempo:'5 s contraction, 20 s relâche',hold:20}),R('pancake',1,'45 s + 5 relevés',{tempo:'tenue',hold:45}),R('strwall',1,'3 cycles',{tempo:'5 s pression, 20 s en avançant',hold:20}),R('wallangel',1,'8',{tempo:'2 s en haut'}),R('sphinx',1,'6/côté',{tempo:'2 s de tenue'}),R('chameau',1,'3 respirations',{tempo:'lent, poitrine haute',hold:20,alt:[{w:5,reps:'4 respirations',hold:25},{w:9,id:'chameaubras',reps:'3/côté',tempo:'lent, poitrine haute'}]}),R('pontsurelev',1,'5 × 5 s',{tempo:'5 s de tenue',from:9}),R('dog',1,'30 s',{tempo:'pédalage lent',hold:30,opt:1}),R('ystand',1,'10-15 s/côté',{tempo:'tenue',hold:15})]}]},
  R:{name:'Remplacement du tissu',sub:'Facultatif. Si tu es fatiguée, saute-la.',mins:'~30 min',blocks:[
   {t:'Tirage léger',m:'~10 min',ex:[R('ytw',1,'1 tour (8 Y + 8 T + 8 W)',{tempo:'1 s de tenue en haut'}),R('row1',2,'10/côté',{tempo:'2-0-1-1',rest:60,rir:'4+',kg:'kg'})]},
   {t:'Mobilité active des écarts',m:'15-20 min',ex:[R('sunsal',1,'2 tours lents',{tempo:'1 mouvement par respiration',opt:1}),R('halfsplit',2,'3 cycles/côté',{tempo:'5 s contraction, 20 s relâche',rest:15,hold:20}),R('pancake',2,'30 s + 5 relevés',{tempo:'tenue',rest:15,hold:30}),R('frog',2,'30 s',{tempo:'tenue',rest:15,hold:30}),R('slr',2,'6/côté',{tempo:'2-0-2-3',rest:20}),R('dog',1,'30 s',{tempo:'pédalage lent',hold:30,opt:1})]}]}
@@ -290,14 +288,16 @@ var OVR = {
  '2026-12-11':{k:'tissu',t:'Tissu (midi)',hint:'Tissu déplacé à vendredi. Pilates de 18 h à 19 h. Rien d’autre aujourd’hui.'},
  '2026-12-12':{k:'C',hint:'Séance allégée. Si la semaine est trop chargée, tu peux la sauter.'},
  '2026-12-13':{k:'M',hint:'Puis les tests de souplesse (onglet Tests, colonne S8).'},
- '2026-12-14':{k:'dance',s:'B',t:'B en journée, danse le soir',hint:'Pas de séance cardio L cette semaine. Première semaine de phase 3 : garde de la marge.'},
- '2026-12-15':{k:'rest',t:'Yoga vinyasa (19 h 30)',hint:'En présentiel toute la journée : rien d’autre aujourd’hui.'},
- '2026-12-16':{k:'A',hint:'Pas de mini-mobilité du mercredi cette semaine.'},
- '2026-12-17':{k:'tissu',t:'Tissu (midi)',hint:'Rien d’autre au programme. Le bonus écarts reste facultatif (échauffement compris) : saute-le si tu as la danse classique ce soir.'},
+ '2026-12-14':{k:'dance',t:'Danse (soir)',hint:'Rien d’autre au programme.'},
+ '2026-12-15':{k:'rest',t:'Repos',hint:'Journée en présentiel : pas de séance.'},
+ '2026-12-16':{k:'A',hint:'Séance allégée, environ 35 min : jambes et hanches, sans la mobilité active.'},
+ '2026-12-17':{k:'tissu',t:'Tissu (midi)',hint:'Option : bonus écarts de 10 min à la maison, échauffement compris. À sauter si tu es fatiguée.'},
  '2026-12-18':{k:'rest',t:'Pilates (18 h)',hint:'Pas de séance aujourd’hui.'},
- '2026-12-19':{k:'C',hint:'Après l’échauffement, fais les tests de souplesse manquants (onglet Tests, colonne S8), puis la séance C.'},
- '2026-12-20':{k:'M',hint:'Yoga doux de 11 h 15 à 12 h 15, mini-mobilité l’après-midi. Si tu es fatiguée, c’est la première à sauter, puis la séance A.'}
+ '2026-12-19':{k:'B',hint:'Séance allégée, environ 35 min : poussée, tirage, épaules, sans le gainage latéral.'},
+ '2026-12-20':{k:'M',hint:'Mini-mobilité d’écarts, environ 15 min.'}
 };
+var STD2 = {1:{k:'dance',t:'Danse (soir)',hint:'Rien d’autre au programme.'},2:{k:'rest',t:'Repos',hint:'Journée en présentiel : pas de séance.'},3:{k:'A',hint:'Séance allégée, environ 35 min.'},4:{k:'tissu',t:'Tissu (midi)',hint:'Option : bonus écarts de 10 min à la maison, échauffement compris. À sauter si tu es fatiguée.'},5:{k:'rest',t:'Pilates (18 h)',hint:'Pas de séance aujourd’hui.'},6:{k:'B',hint:'Séance allégée, environ 35 min.'},0:{k:'M',hint:'Mini-mobilité d’écarts, environ 15 min.'}};
+var STD2_FROM='2026-12-14';
 var VAC = {1:'Vacances : pas de danse lundi. Séance A lundi ou mardi. Si tu la fais lundi, décale la mini-mobilité au mardi.',2:'Vacances : ni danse ni tissu. Séances espacées de 48 h, remplacement du tissu jeudi (facultatif).'};
 
 /* ================= Utilitaires ================= */
@@ -314,7 +314,7 @@ function wRow(w){if(w<1)return W[1];if(w>12)return W[12];return W[w];}
 function exFor(ex,w){if(!ex.alt)return ex;var alts=Array.isArray(ex.alt)?ex.alt:[ex.alt],pick=null,i;for(i=0;i<alts.length;i++){if(w>=alts[i].w)pick=alts[i];}if(!pick)return ex;var x={},k;for(k in ex)x[k]=ex[k];for(k in pick)x[k]=pick[k];delete x.alt;if(pick.hold===undefined)delete x.hold;return x;}
 function planFor(d){
   var key=ymd(d), o=OVR[key], dow=d.getDay();
-  var base=o||STD[dow];
+  var base=o||(key>=STD2_FROM?STD2:STD)[dow];
   var k=base.k;
   var out={k:k,date:key,hint:base.hint||'',sess:null,title:'',sub:''};
   if(SESS[k]){out.sess=k;out.title=SESS[k].name;out.sub=SESS[k].sub;}
@@ -324,13 +324,13 @@ function planFor(d){
   else {out.title=base.t;out.sub='Rien de prévu au programme';}
   return out;
 }
-var QUOTA={A:1,B:1,C:1,M:2,L:1};
+var QUOTA={A:1,B:1,C:0,M:1,L:0};
 function sessCat(s){return s==='N'?'M':s;}
 function weekCounts(w){var c={A:0,B:0,C:0,M:0,L:0};finishedInWeek(w).forEach(function(l){var k=sessCat(l.sess);if(c[k]!=null)c[k]++;});return c;}
 function doneSessOn(key){var out=[];Object.keys(state.log).forEach(function(k){var l=state.log[k];if(l.date===key&&l.fin&&SESS[l.sess])out.push(l.sess);});out.sort();return out;}
 function doneLine(key,p){var ds=doneSessOn(key);if(!ds.length)return '';var pc=p.sess&&p.k!=='dance'?sessCat(p.sess):null;var other=ds.filter(function(s){return sessCat(s)!==pc;});if(!other.length)return '';return '<div class="small" style="color:var(--ok);font-weight:600">Fait : '+other.map(function(s){return esc(SESS[s].name);}).join(', ')+(pc?' (prévu : '+esc(SESS[p.sess].name)+')':'')+'</div>';}
 function doneCode(key,pl){var codes=[],ak=pl.k==='dance'?'D':(pl.k==='tissu'?'T':null);if(ak&&actDone(key,ak))codes.push(ak);doneSessOn(key).forEach(function(s){if('ABCNMRL'.indexOf(s)>=0)codes.push(s==='N'?'M':s);});return codes.length?codes.join('+'):'✓';}
-function weekChecklist(w){if(w<1||w>12)return '';var c=weekCounts(w),items=[['A','A'],['B','B'],['C','C'],['M','Mini-mobilité'],['L','Cardio lundi']];return '<p class="small" style="margin-top:2px"><b>Séances de la semaine :</b> '+items.map(function(it){var q=QUOTA[it[0]],n=Math.min(c[it[0]],q);return (n>=q?'✓ ':'')+it[1]+(q>1?' '+n+'/'+q:'');}).join(' · ')+'</p>';}
+function weekChecklist(w){if(w<1||w>12)return '';var c=weekCounts(w),items=[['A','A'],['B','B'],['M','Mini-mobilité']];return '<p class="small" style="margin-top:2px"><b>Séances de la semaine :</b> '+items.map(function(it){var q=QUOTA[it[0]],n=Math.min(c[it[0]],q);return (n>=q?'✓ ':'')+it[1]+(q>1?' '+n+'/'+q:'');}).join(' · ')+(c.C?' · C faite ✓':'')+'</p>';}
 function dayCode(p){
   if(p.k==='A'||p.k==='B'||p.k==='C')return p.k;
   if(p.k==='M'||p.k==='N')return 'M';
@@ -565,7 +565,7 @@ function vToday(){
   var mon=weekMon(Math.max(1,Math.min(12,w||1)));
   if(w===0)mon=START;
   var fin=finishedInWeek(w), cnt=0;fin.forEach(function(l){if(l.sess!=='R'&&l.sess!=='X'&&l.sess!=='W'&&l.sess!=='L')cnt++;});
-  h+='<section class="card"><div class="row"><h2 class="grow">Cette semaine</h2><span class="muted small num">'+cnt+' / 5 séances</span></div><div class="week">';
+  h+='<section class="card"><div class="row"><h2 class="grow">Cette semaine</h2><span class="muted small num">'+cnt+' / 3 séances</span></div><div class="week">';
   for(var i=0;i<7;i++){
     var d=addDays(mon,i), pl=planFor(d), key=ymd(d);
     var dn=false;Object.keys(state.log).forEach(function(k){var l=state.log[k];if(l.date===key&&l.fin)dn=true;});
@@ -644,7 +644,7 @@ function finishForm(lg){
 
 function vLog(){
   var h='';
-  h+='<section class="card"><h2>Régularité</h2><p class="small muted">5 séances prévues par semaine : A, B, C et 2 mini-mobilités.</p><div>';
+  h+='<section class="card"><h2>Régularité</h2><p class="small muted">3 séances prévues par semaine : A, B et 1 mini-mobilité. La séance C et la mini-mobilité du mercredi sont facultatives.</p><div>';
   var now=new Date(), cw=weekOf(now);
   for(var w=1;w<=12;w++){
     var fin=finishedInWeek(w), counts={A:0,B:0,C:0,M:0}, extra=0;
@@ -760,7 +760,7 @@ function vGuide(){
   var h='<section class="card guide"><h2>Lire une séance</h2><ul><li><b>RIR</b> : nombre de répétitions que tu pourrais encore faire avant l\'échec. Si tu estimes mal, termine la série en pouvant encore parler en phrases courtes.</li><li><b>Tempo</b> : 4 chiffres en secondes, dans l\'ordre descente, pause en bas, montée, pause en haut. 3-1-1-0 = descente 3 s, pause 1 s, montée 1 s.</li><li><b>Semaine allégée</b> : S4, S8 et S12. 1 série par exercice de force, RIR 4 ou plus, la mobilité continue. Les tests se font ces semaines-là.</li></ul></section>';
   h+='<section class="card guide"><h2>Le tempo, en détail</h2><p>4 chiffres, en secondes, toujours dans cet ordre : descente, pause en bas, montée, pause en haut.</p><ul><li><b>3-1-1-0</b> (squat) : tu descends en 3 s, tu restes 1 s en bas sans te laisser tomber, tu remontes en 1 s, puis tu enchaînes (0 = pas de pause en haut).</li><li><b>4-1-1-0</b> : pareil avec une descente de 4 s (phase 3).</li><li><b>2-0-1-1</b> (rowing) : tu tires en 1 s et tu serres l\'omoplate 1 s en haut.</li><li><b>3-2-1-0</b> (pompes avec pause) : descente de 3 s, pause de 2 s en bas.</li></ul><p>Pourquoi : descendre lentement fait travailler plus fort sans ajouter de poids, et la pause supprime l\'élan et protège tes articulations. Compte dans ta tête « un, deux, trois ». Si tu ne tiens pas le tempo, la charge est trop lourde ou tu es trop fatiguée : allège. Quand c\'est écrit « lent », bouge doucement sans compter.</p></section>';
   h+='<section class="card guide"><h2>Douleur ou courbature ?</h2><ul><li>Une courbature est diffuse et se calme en 48 à 72 h.</li><li>Une sensation d\'étirement est tolérable et disparaît dès que tu relâches.</li><li>Une douleur est aiguë, localisée, articulaire, ou augmente pendant et après l\'exercice. Arrête, passe à la régression, filme le mouvement.</li><li>Si elle dure plus d\'une semaine, te réveille la nuit ou s\'accompagne d\'engourdissements ou d\'instabilité : avis médical avant de continuer.</li><li>Précautions : genoux et coudes souples, jamais de cambrure passive du bas du dos, poignets échauffés et appui sur les doigts. Si une articulation « part », réduis l\'amplitude.</li></ul></section>';
-  h+='<section class="card guide"><h2>Semaine normale</h2><ul><li>Lundi : cardio de 30 min le matin ou à midi (séance L), danse le soir. Mardi : séance A. Mercredi : mini-mobilité (circuit de hanches).</li><li>Jeudi : tissu. Vendredi : séance B. Samedi : séance C.</li><li>Dimanche : mini-mobilité légère, facultative.</li><li>Une séance manquée : ne la rattrape pas. Une semaine complète manquée : refais la semaine précédente. Deux semaines ou plus : reprends avec des charges réduites de 10-20 %.</li></ul></section>';
+  h+='<section class="card guide"><h2>Semaine normale (depuis la S9)</h2><ul><li>Mercredi : séance A allégée (environ 35 min). Samedi : séance B allégée (environ 35 min). Dimanche : mini-mobilité d’écarts (environ 15 min).</li><li>Lundi danse, jeudi tissu (bonus écarts de 10 min en option), vendredi pilates, mardi repos.</li><li>La séance C et la mini-mobilité du mercredi sont facultatives, pour les semaines où tu as de l’énergie.</li><li>Une séance manquée : ne la rattrape pas. Une semaine complète manquée : refais la semaine précédente. Deux semaines ou plus : reprends avec des charges réduites de 10-20 %.</li></ul></section>';
   h+='<section class="card guide"><h2>Cardio doux et pas</h2><ul><li>Note tes pas du jour dans l\'onglet Jour. L\'objectif monte par paliers : 4000, 5000, 6000 puis 7000 par jour.</li><li>La marche rapide dure 25 à 30 min, deux fois par semaine au maximum, les jours sans séance de force. Tu dois pouvoir parler mais pas chanter.</li><li>Les intervalles ont leur place le lundi, dans la séance cardio de 30 min (séance L) : effort soutenu, tu ne peux dire que des phrases courtes.</li></ul></section>';
   h+='<section class="card guide"><h2>Matériel</h2><ul><li>Haltères : 10 kg maximum chacun avec ton kit. Avant d\'acheter des disques de 5 kg, passe aux tempos lents, aux pauses et aux variantes plus dures.</li><li>Sans haltères : sac à dos chargé.</li></ul></section>';
   h+='<section class="card guide"><h2>Chaque semaine</h2><p>Copie ton bilan depuis l\'onglet Aujourd\'hui, colle-le à Claude avec tes éventuelles douleurs, et le programme est ajusté à partir de tes retours. Filme tes mouvements clés pour qu\'il puisse les corriger.</p></section>';
